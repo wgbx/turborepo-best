@@ -13,8 +13,6 @@ import JotaiDemo from '@admin/components/JotaiDemo'
 import UseRequestDemo from '@admin/components/UseRequestDemo'
 import IframeDemo from '@admin/components/IframeDemo'
 
-const hidden = true
-
 export default function Home() {
   const [activeTab, setActiveTab] = useState('iframe')
 
@@ -23,57 +21,48 @@ export default function Home() {
       key: 'antd',
       label: 'Ant Design Form',
       children: <AntdForm />,
-      hidden: false,
     },
     {
       key: 'react-hook-form',
       label: 'React Hook Form',
       children: <ReactHookForm />,
-      hidden: false,
     },
     {
       key: 'virtual-scroll',
       label: '虚拟滚动',
       children: <VirtualScrollDemo />,
-      hidden,
     },
     {
       key: 'react-query',
       label: 'React Query',
       children: <ReactQuery />,
-      hidden,
     },
     {
       key: 'currency',
       label: '货币管理',
       children: <Currency />,
-      hidden: false,
     },
     {
       key: 'color-picker',
       label: '拾色器',
       children: <ColorPickerDemo />,
-      hidden: false,
     },
     {
       key: 'jotai',
       label: 'Jotai 状态管理',
       children: <JotaiDemo />,
-      hidden: false,
     },
     {
       key: 'use-request',
       label: 'useRequest',
       children: <UseRequestDemo />,
-      hidden: false,
     },
     {
       key: 'iframe',
       label: 'Iframe Embedding',
       children: <IframeDemo />,
-      hidden: false,
     },
-  ].filter((item) => !item.hidden)
+  ]
 
   return (
     <div className="min-h-screen bg-gray-50 py-8">
